@@ -1,6 +1,6 @@
 # RFML Notebooks
 
-Small PyTorch experiments in radio frequency machine learning (RFML). They go with a post on my blog, [OhmDSP](https://ohmdsp.github.io/).
+Small PyTorch experiments in radio frequency machine learning (RFML). They go with my blog post, [More RFML](https://ohmdsp.github.io/more-rfml/).
 
 | | What it does | Data |
 |---|---|---|
@@ -24,11 +24,15 @@ Based on the first paper below. It uses the authors' RadCom dataset, which is no
 
 Over all signal-to-noise ratios from -20 to 18 dB, test accuracy is 76% for modulation and 67% for signal type. From 2 dB up, both are about 99% or better.
 
+![Multi-task accuracy against signal-to-noise ratio](plots/mtl_snr.png)
+
 ## I/Q and spectrogram together
 
 Based on the second paper below. It simulates OFDM, MFSK, BPSK, and frequency hopping signals and every mixture of them, for 15 classes.
 
 Test accuracy is 88% at signal-to-noise ratios from -8 to 20 dB. The hardest class is the mix of MFSK, BPSK, and frequency hopping, at 55%. This is from one training run, and the validation accuracy moves around a lot from epoch to epoch, so expect some variation. Training took about 15 minutes on an Apple M2 Ultra.
+
+![Accuracy for each of the 15 classes](plots/cnn_lstm_classes.png)
 
 The signals are simple simulations. A useful next step is to train it without the spectrogram and compare.
 
