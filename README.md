@@ -56,3 +56,15 @@ Results will vary a little from run to run and between computers.
 1. A. Jagannath and J. Jagannath, [Multi-task Learning Approach for Automatic Modulation and Wireless Signal Classification](https://arxiv.org/abs/2101.10254), IEEE International Conference on Communications, 2021.
 2. W. Zhang, M. Feng, M. Krunz, and A. Hossein Yazdani Abyaneh, [Signal Detection and Classification in Shared Spectrum: A Deep Learning Approach](https://doi.org/10.1109/INFOCOM42981.2021.9488834), IEEE INFOCOM, 2021.
 3. A. Jagannath and J. Jagannath, [Dataset for Modulation Classification and Signal Type Classification for Multi-task and Single Task Learning](https://doi.org/10.1016/j.comnet.2021.108441), Computer Networks, vol. 199, 108441, 2021.
+
+## License and credit
+
+The code is free to use under the [MIT License](LICENSE). Keep the copyright
+notice if you copy or adapt it. The RadCom dataset is not part of this repo and
+has its own license (CC BY-NC-SA 4.0), which does not allow commercial use.
+
+If this work helps with a paper, report or product, please cite it:
+
+> D. Ohm, "RFML Notebooks," 2026. https://github.com/ohmdsp/rfml-notebooks
+
+Please also cite the papers above for the methods and the dataset.
