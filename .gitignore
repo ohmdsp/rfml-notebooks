@@ -8,3 +8,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .DS_Store
+
+# Journal papers, kept on this computer only
+references/
+*.pdf
